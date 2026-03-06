@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Search Animals</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+<div class="logo">🐾 WildLife Explorer</div>
+
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="search.html">Search</a></li>
+</ul>
+</nav>
+
+<section class="search-section">
+
+<h1>Search for an Animal</h1>
+
+<div class="search-box">
+<input type="text" id="animalInput" placeholder="Enter animal name">
+<button onclick="getAnimal()">Search</button>
+</div>
+
+<div class="result-box">
+
+<p><strong>Name:</strong> <span id="name"></span></p>
+<p><strong>Scientific Name:</strong> <span id="scientific"></span></p>
+<p><strong>Diet:</strong> <span id="diet"></span></p>
+<p><strong>Lifespan:</strong> <span id="lifespan"></span></p>
+<p><strong>Habitat:</strong> <span id="habitat"></span></p>
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
